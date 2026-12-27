@@ -1,0 +1,50 @@
+Question_ID,Category,Question,Expected_Answer,Actual_Answer,Result,Response_Time,,Memory_MB,Source_Pages
+1,Easy,What is the name of the course?,,"The name of the course is ""Programming with Python.""",,15.09,[' '],86.38,"2, 3, 6"
+2,Easy,What is the main objective of the course?,,The main objective of the course is to learn to design and program Python applications.,,1.69,[''],86.41,"2, 3, 6"
+3,Easy,Which programming language is taught?,,The programming language taught is Python.,,11.29,[''],86.43,"3, 2, 6"
+4,Easy,Which semester is this course for?,,This course is for Semester II.,,6.9,[''],86.45,"6, 2, 1"
+5,Easy,What are the main topics covered?,,"The main topics covered in the course are:
+
+1. Introduction to Python programming
+2. Python components and structure
+3. Python applications and real-world problems
+4. Python programming for various industries and professions
+5. Python's simplicity, readability, and versatility
+6. Hands-on experience in solving practical problems using Python
+7. Career growth opportunities in software development, data analysis, machine learning, and web development",,11.87,[''],86.47,"2, 5, 6"
+6,Easy,What are the learning outcomes?,,"After successful completion of this course, students would be able to:
+
+- OC 1. Store, manipulate, and access data effectively in Python.",,10.4,[''],86.42,"3, 5, 2"
+7,Easy,What skills does the course develop?,,"The course develops skills in designing and programming Python applications, exploring Python's components and structure, defining the structure and components of a Python program, learning to write loops and decision statements in Python, and understanding inbuilt input/output operations and compound data types in Python.",,9.92,[''],86.42,"3, 2, 6"
+8,Easy,What is the course description?,,"The course description is: Introduction: This course provides a comprehensive understanding of Python programming, focusing on designing and developing Python applications. Students will delve into the intricacies of Python programming, exploring its components and structure to gain a solid foundation in this versatile language.",,11.48,[''],86.42,"2, 3, 6"
+9,Easy,What is the course title?,,"The course title is ""Programming with Python"".",,4.76,[''],86.42,"2, 6, 1"
+10,Easy,How does Python help in data science?,,"Python is widely used in data science due to its simplicity, readability, and extensive libraries that make it easy to manipulate and analyze data. Key benefits include:
+
+- **Data Manipulation**: Python's libraries like Pandas allow for efficient data manipulation and analysis.
+- **Visualization**: Libraries such as Matplotlib and Seaborn help in creating insightful visualizations.
+- **Machine Learning**: Python's ecosystem supports various machine learning frameworks like TensorFlow and Scikit-learn, making it ideal for building predictive models.
+- **Automation**: Python scripts can automate data processing tasks, saving time and reducing errors.
+- **Community Support**: The Python community is large and active, providing extensive resources and support for data science projects.
+
+Python's versatility and ease of use make it a preferred language for data science projects, enabling professionals to tackle complex data analysis tasks efficiently.",,20.72,[''],86.43,"3, 2, 4"
+11,Hard,How does this course connect with other courses?,,"This course connects with other courses through its focus on Python programming, which is a foundational skill set that complements and enhances learning in various other courses. It serves as a common thread connecting different domains of technology, such as data science, web development, machine learning, and automation.",,9.48,[''],86.43,"3, 2, 6"
+12,Hard,How can the topics be applied in real-world situations?,,"The topics in Python programming can be applied in real-world situations in various ways. For example, students can design and develop Python applications for web development, data science, artificial intelligence, and automation. They can also apply their knowledge to solve practical problems in these fields, such as creating algorithms for data analysis or developing software for machine learning. Additionally, the skills learned in Python programming can be used in software development, data analysis, and other related industries.",,27.16,[''],86.41,"5, 3, 2"
+13,Hard,What knowledge is needed to understand the course?,,"To understand the course, you need to learn Python programming.",,1.94,[''],86.42,"3, 2, 6"
+14,Hard,How do the course topics support problem-solving?,,"The course topics support problem-solving by providing students with the skills and knowledge necessary to design and develop Python applications. Through hands-on experience in solving practical problems using Python, students gain the ability to apply their understanding of Python programming to real-world scenarios. This experience helps them develop critical thinking and problem-solving skills, making them well-prepared for various industries and professions.",,14.45,[''],86.46,"2, 3, 5"
+15,Hard,What is the relationship between Python and web development?,,"Python is a foundational skill set that complements and enhances learning in various other courses, including web development.",,9.7,[''],86.47,"3, 2, 5"
+16,Hard,How does the course support further learning?,,"The course supports further learning by providing a solid foundation in Python programming through its comprehensive understanding of Python applications, components, structure, and structure of a Python program. It also covers writing loops and decision statements, inbuilt input/output operations, and compound data types, enabling students to apply their knowledge to real-world applications. The practical work and hands-on experience gained throughout the course make it suitable for career growth and innovation in various industries.",,13.07,[''],86.48,"3, 2, 6"
+17,Hard,What concepts are important for practical programming?,,"For practical programming, the following concepts are important:
+
+- Design and program Python applications
+- Explore components of Python programming and understand its structure
+- Define the structure and components of a Python program
+- Write loops and decision statements in Python
+- Understand inbuilt input/output operations and compound data types in Python",,5.77,[''],86.48,"5, 3, 2"
+18,Hard,How can the course skills be used in different fields?,,"The course skills in Python programming can be used in various fields such as software development, data analysis, artificial intelligence, cybersecurity, and automation. For example, software developers can use Python to design and develop applications, while data analysts can use it to manipulate and access data effectively. Machine learning engineers can use Python to implement complex algorithms, and web developers can use it to design and develop web applications. Cybersecurity professionals can use Python to analyze and mitigate security threats, and automation professionals can use it to streamline processes and automate tasks.",,14.4,[''],86.5,"3, 2, 5"
+19,Hard,What is the connection between programming and data analysis?,,"Programming is foundational to data analysis because Python, the programming language used in this course, is widely used in data science. Python's simplicity, readability, and versatility make it an excellent tool for data analysis. It allows for effective data manipulation, storage, and access, which are crucial skills in data science. Additionally, Python's community support and robust libraries make it easy to perform complex data analysis tasks.",,6.97,[''],86.51,"3, 2, 5"
+20,Hard,Explain the overall purpose of the course in detail.,,"The course ""Programming with Python"" is designed to provide a comprehensive understanding of Python programming, focusing on designing and developing Python applications. Students will delve into the intricacies of Python programming, exploring its components and structure to gain a solid foundation in this versatile language. The course is highly relevant in today's technology-driven world, offering abundant opportunities for career growth and innovation. Learning Python programming equips students with a valuable skill set applicable across a wide range of industries and professions. Throughout the course, students will apply their knowledge of Python programming to design, develop, and implement real-world applications, gaining hands-on experience in solving practical problems using Python. The course aims to engage and reward students with the process of learning Python, fostering a keen interest in exploring its capabilities.",,15.03,[''],86.52,"2, 3, 6"
+21,Unanswerable,Who is the current Prime Minister of Japan?,,I could not find this information in the document.,,9.7,[''],86.53,"1, 3, 6"
+22,Unanswerable,What is the capital of France?,,I could not find this information in the document.,,8.75,[''],86.54,"1, 6, 3"
+23,Unanswerable,What is the current stock price of Apple?,,I could not find this information in the document.,,6.59,[''],86.55,"1, 6, 5"
+24,Unanswerable,Who is the principal of my college?,,I could not find this information in the document.,,7.31,[''],86.59,"6, 3, 1"
+25,Unanswerable,What will be the weather tomorrow in Mumbai?,,I could not find this information in the document.,,7.4,[''],86.6,"6, 1, 3"
