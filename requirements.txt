@@ -1,0 +1,7 @@
+
+streamlit
+ollama
+pymupdf
+numpy
+pandas
+psutil
